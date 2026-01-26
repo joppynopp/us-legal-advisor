@@ -1,6 +1,6 @@
 # 🚀 Top 10 RAG Projects - Complete Implementation Guides
 
-> **A comprehensive collection of beginner-friendly RAG (Retrieval-Augmented Generation) project guides covering diverse domains from agriculture to legal tech.**
+> **A comprehensive collection of beginner-friendly RAG (Retrieval-Augmented Generation) project guides covering diverse domains from agriculture to legal techology.**
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
