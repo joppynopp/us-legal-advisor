@@ -1,0 +1,190 @@
+FEDERAL CRIMINAL STATUTES — FETCHED FROM CORNELL LAW (law.cornell.edu)
+Source: United States Code via Cornell Legal Information Institute
+Fetched for educational reference only.
+
+========================================================
+18 U.S.C. § 371 — Conspiracy to Commit Offense or to Defraud United States
+========================================================
+If two or more persons conspire either to commit any offense against the United States, or to defraud
+the United States, or any agency thereof in any manner or for any purpose, and one or more of such
+persons do any act to effect the object of the conspiracy, each shall be fined under this title or
+imprisoned not more than five years, or both.
+
+If, however, the offense, the commission of which is the object of the conspiracy, is a misdemeanor
+only, the punishment for such conspiracy shall not exceed the maximum punishment provided for such
+misdemeanor.
+
+Legislative History: Originally enacted June 25, 1948. Amended by the Violent Crime Control and Law
+Enforcement Act of 1994.
+
+========================================================
+18 U.S.C. § 922(g) — Unlawful Acts: Prohibited Persons and Firearms
+========================================================
+It shall be unlawful for any person:
+(1) who has been convicted in any court of, a crime punishable by imprisonment for a term exceeding one year;
+(2) who is a fugitive from justice;
+(3) who is an unlawful user of or addicted to any controlled substance as defined in section 102 of the
+    Controlled Substances Act (21 U.S.C. 802);
+(4) who has been adjudicated as a mental defective or committed to a mental institution;
+(5) who, being an alien, is illegally or unlawfully in the United States or has been admitted to the
+    United States under a nonimmigrant visa;
+(6) who has been discharged from the Armed Forces under dishonorable conditions;
+(7) who, having been a citizen of the United States, has renounced his citizenship;
+(8) who is subject to a court order that was issued after a hearing of which such person received actual
+    notice, and at which such person had the opportunity to participate, that restrains such person from
+    harassing, stalking, or threatening an intimate partner of such person or child of such intimate
+    partner or person;
+(9) who has been convicted in any court of a misdemeanor crime of domestic violence,
+to ship or transport in interstate or foreign commerce, or possess in or affecting commerce, any firearm
+or ammunition; or to receive any firearm or ammunition which has been shipped or transported in
+interstate or foreign commerce.
+
+========================================================
+18 U.S.C. § 1030 — Computer Fraud and Abuse Act (CFAA)
+========================================================
+(a) Prohibited Conduct. Whoever intentionally:
+(1) accesses a computer without authorization or exceeds authorized access to obtain national defense
+    or foreign relations information with intent to injure the U.S. or benefit a foreign nation;
+(2) intentionally accesses a computer without authorization or exceeds authorized access to obtain
+    information from a financial record of a financial institution, from the U.S. government, or from
+    any protected computer;
+(3) intentionally accesses nonpublic U.S. government computers;
+(4) accesses a protected computer with intent to defraud to obtain something of value exceeding $5,000;
+(5) knowingly transmits a program, information, code, or command that causes damage to a protected computer;
+(6) knowingly traffics in passwords to defraud or affecting interstate commerce;
+(7) threatens to damage a protected computer with intent to extort money.
+
+Penalties (Subsection c):
+- Subsection (a)(1): Up to 10 years; 20 years if prior conviction.
+- Subsection (a)(2)–(3): Up to 1 year; 5 years if aggravated; 10 years if prior conviction.
+- Subsection (a)(4)–(7): Up to 5 years; 10 years if prior conviction.
+- Subsection (a)(5) damage offenses: 5–20 years depending on harm; life if death results.
+
+Civil liability (g): Victims may sue for compensatory damages and injunctive relief if loss aggregates
+$5,000+, involves medical records, physical injury, or public safety threats.
+
+========================================================
+18 U.S.C. § 1341 — Mail Fraud
+========================================================
+Whoever, having devised or intending to devise any scheme or artifice to defraud, or for obtaining money
+or property by means of false or fraudulent pretenses, representations, or promises, places in any post
+office or authorized depository for mail matter, any matter or thing whatever to be sent or delivered by
+the Postal Service, or deposits or causes to be deposited any matter or thing whatever to be sent or
+delivered by any private or commercial interstate carrier, or takes or receives therefrom, any such
+matter or thing, or knowingly causes to be delivered by mail or such carrier according to the direction
+thereon, or at the place at which it is directed to be delivered by the person to whom it is addressed,
+any such matter or thing, shall be fined under this title or imprisoned not more than 20 years, or both.
+If the violation occurs in relation to, or involving any benefit authorized, transported, transmitted,
+transferred, disbursed, or paid in connection with, a presidentially declared disaster or emergency, or
+affects a financial institution, such person shall be fined not more than $1,000,000 or imprisoned not
+more than 30 years, or both.
+
+Legislative History: Originally enacted 1948. Maximum increased from 5 to 20 years in 2002. Disaster
+fraud enhancement added in 2008.
+
+========================================================
+18 U.S.C. § 1343 — Wire Fraud
+========================================================
+Whoever, having devised or intending to devise any scheme or artifice to defraud, or for obtaining money
+or property by means of false or fraudulent pretenses, representations, or promises, transmits or causes
+to be transmitted by means of wire, radio, or television communication in interstate or foreign commerce,
+any writings, signs, signals, pictures, or sounds for the purpose of executing such scheme or artifice,
+shall be fined under this title or imprisoned not more than 20 years, or both.
+If the violation occurs in relation to, or involving any benefit authorized, transported, transmitted,
+transferred, disbursed, or paid in connection with, a presidentially declared disaster or emergency, or
+affects a financial institution, such person shall be fined not more than $1,000,000 or imprisoned not
+more than 30 years, or both.
+
+Legislative History: Added July 16, 1952. Maximum increased from 5 to 20 years in 2002. Disaster
+fraud enhancement added in 2008.
+
+========================================================
+18 U.S.C. § 1512 — Tampering with a Witness, Victim, or Informant
+========================================================
+(a) Physical violence or killing:
+    Killing another to prevent testimony: penalties under §§ 1111 and 1112.
+    Attempted murder or physical force: imprisoned not more than 30 years.
+    Threats of physical force: imprisoned not more than 20 years.
+
+(b) Intimidation and corrupt persuasion:
+    Covers intimidation, threats, corrupt persuasion, or misleading conduct to influence testimony
+    or evidence. Penalty: fined or imprisoned not more than 20 years, or both.
+
+(c) Document tampering and obstruction:
+    Altering, destroying, mutilating, or concealing records intended for official proceedings.
+    Penalty: imprisoned not more than 20 years, or both.
+
+(d) Harassment:
+    Intentional harassment that discourages testimony or reporting.
+    Penalty: imprisoned not more than 3 years, or both.
+
+(e) Affirmative defense: Conduct was lawful and intended solely to encourage truthful testimony.
+
+(k) Conspiracy to commit any offense under this section carries the same penalties as the underlying offense.
+
+========================================================
+18 U.S.C. § 3553 — Imposition of a Sentence
+========================================================
+(a) Factors to be considered:
+The court shall impose a sentence sufficient, but not greater than necessary, to comply with the
+purposes set forth in paragraph (2) of this subsection. The court shall consider:
+(1) the nature and circumstances of the offense and history and characteristics of the defendant;
+(2) the need for the sentence imposed to:
+    (A) reflect the seriousness of the offense, promote respect for the law, provide just punishment;
+    (B) afford adequate deterrence to criminal conduct;
+    (C) protect the public from further crimes of the defendant;
+    (D) provide the defendant with needed correctional treatment in the most effective manner;
+(3) the kinds of sentences available;
+(4) the kinds of sentence and the sentencing range established by the Sentencing Guidelines;
+(5) any pertinent policy statement of the Sentencing Commission;
+(6) the need to avoid unwarranted sentence disparities among defendants with similar records;
+(7) the need to provide restitution to any victims of the offense.
+
+(b) Application of Guidelines: Court shall impose a sentence within the Guidelines range unless
+aggravating or mitigating circumstances warrant departure.
+
+(c) Statement of reasons: Court must state reasons for sentence in open court.
+
+(e) Substantial assistance: Government may move for sentence below statutory minimum to reflect
+defendant's substantial assistance in investigating or prosecuting another person.
+
+(f) Safety valve: Court may impose sentence below mandatory minimum for certain drug offenses if:
+    (1) defendant has no more than 4 criminal history points;
+    (2) offense did not involve violence, threats, or a firearm;
+    (3) offense did not result in death or serious bodily injury;
+    (4) defendant was not an organizer, leader, manager, or supervisor;
+    (5) not later than the time of sentencing, defendant has truthfully provided all information
+        concerning the offense.
+
+========================================================
+21 U.S.C. § 841 — Prohibited Acts: Controlled Substances
+========================================================
+(a) Unlawful Acts. Except as authorized, it shall be unlawful for any person knowingly or intentionally:
+(1) to manufacture, distribute, or dispense, or possess with intent to manufacture, distribute, or
+    dispense, a controlled substance; or
+(2) to create, distribute, or dispense, or possess with intent to distribute or dispense, a counterfeit substance.
+
+(b) Penalties:
+Schedule I/II Substances — Tier 1 (largest quantities, e.g., 1kg+ heroin, 5kg+ cocaine, 50g+ meth pure):
+  - 10 years to life imprisonment.
+  - 20 years to life if death or serious bodily injury results.
+  - Prior felony drug conviction: 20 years to life; life if death/injury results.
+  - Fines: up to $10M (individuals), $50M (organizations).
+
+Schedule I/II Substances — Tier 2 (e.g., 100g+ heroin, 500g+ cocaine, 5g+ meth pure, 28g+ crack):
+  - 5 to 40 years imprisonment.
+  - 20 years to life if death or serious bodily injury results.
+  - Prior felony drug conviction: 10 years to life.
+  - Fines: up to $5M (individuals), $25M (organizations).
+
+Schedule III Substances:
+  - Up to 10 years (first offense); up to 20 years (subsequent offense).
+
+Schedule IV Substances:
+  - Up to 5 years (first offense); up to 10 years (subsequent offense).
+
+Schedule V Substances:
+  - Up to 1 year (first offense); up to 4 years (subsequent offense).
+
+Additional provisions: Supervised release of 2–10 years applies post-imprisonment. Special penalties
+for internet drug distribution. Prior convictions substantially increase all penalties.

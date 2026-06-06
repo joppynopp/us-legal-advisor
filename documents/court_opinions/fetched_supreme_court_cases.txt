@@ -1,0 +1,97 @@
+U.S. SUPREME COURT CRIMINAL LAW OPINIONS — FETCHED FROM FINDLAW (caselaw.findlaw.com)
+Source: FindLaw Case Law Database
+Fetched for educational reference only.
+
+========================================================
+Gideon v. Wainwright, 372 U.S. 335 (1963)
+No. 155 | Argued: January 15, 1963 | Decided: March 18, 1963
+Court: United States Supreme Court
+========================================================
+FACTS:
+Charles Gideon faced felony burglary charges in Florida without funds for legal representation.
+The state denied his request for appointed counsel, as Florida law only provided court-appointed
+attorneys in capital cases. Gideon represented himself at trial, was convicted, and sentenced to
+five years in prison. He subsequently handwrote a petition to the Supreme Court, arguing that the
+refusal to appoint counsel violated his constitutional rights.
+
+QUESTION PRESENTED:
+Does the Sixth Amendment's guarantee of counsel apply to criminal defendants in state courts?
+
+HOLDING:
+The Supreme Court unanimously held (9-0) that the constitutional right to counsel applies to criminal
+defendants in state courts through the Fourteenth Amendment's Due Process Clause. The decision overturned
+Betts v. Brady (1942), which had permitted states to deny appointed counsel absent special circumstances.
+
+MAJORITY OPINION (Justice Black):
+The Court determined that "the right to counsel is deeply rooted in American jurisprudence" and that
+the adversarial nature of criminal proceedings requires competent counsel to ensure a fair trial.
+
+"[A]ny person haled into court, who is too poor to hire a lawyer, cannot be assured a fair trial unless
+counsel is provided for him. This seems to us to be an obvious truth. Governments, both state and federal,
+quite properly spend vast sums of money to establish machinery to try defendants accused of crime.
+Lawyers to prosecute are everywhere deemed essential to protect the public's interest in an orderly
+society. Similarly, there are few defendants charged with crime, few indeed, who fail to hire the best
+lawyers they can get to prepare and manage their defenses. That government hires lawyers to prosecute
+and defendants who have the money hire lawyers to defend are the strongest indications of the wide-spread
+belief that lawyers in criminal courts are necessities, not luxuries."
+
+IMPACT:
+- Established the public defender system across the United States.
+- Extended in Argersinger v. Hamlin (1972) to any case where imprisonment is actually imposed.
+- Extended in Alabama v. Shelton (2002) to cover suspended sentences involving potential imprisonment.
+- Right applies at all critical stages of criminal proceedings.
+
+========================================================
+Terry v. Ohio, 392 U.S. 1 (1968)
+No. 67 | Argued: December 12, 1967 | Decided: June 10, 1968
+Court: United States Supreme Court
+========================================================
+FACTS:
+Detective Martin McFadden, a 39-year veteran officer, observed John Terry and Richard Chilton
+repeatedly pacing past a store window approximately 24 times over 10–12 minutes, pausing to peer
+inside. A third man briefly joined them. McFadden suspected the men were "casing a job, a stick-up."
+When the suspects left and rejoined the third man blocks away, McFadden approached, identified himself
+as a police officer, and asked their names. Upon receiving mumbled responses, he patted down the outside
+of Terry's clothing and felt a pistol. He removed the weapon and patted down the others, finding another
+revolver on Chilton. Terry was convicted of carrying a concealed weapon.
+
+QUESTION PRESENTED:
+May police conduct a brief investigatory stop and protective frisk based on less than probable cause?
+
+HOLDING:
+The Supreme Court affirmed Terry's conviction, establishing that police may conduct a limited
+investigatory stop based on "reasonable suspicion" — a lower standard than probable cause — and a
+protective pat-down for weapons if the officer reasonably believes the suspect may be armed and dangerous.
+
+MAJORITY OPINION (Chief Justice Warren):
+"Where a reasonably prudent officer is warranted in believing his safety or that of others is endangered,
+he may make a reasonable search for weapons of the person believed by him to be armed and dangerous."
+
+The Court held: "In justifying the particular intrusion the police officer must be able to point to
+specific and articulable facts which, taken together with rational inferences from those facts, reasonably
+warrant that intrusion."
+
+The Court rejected arguments that stops and frisks fall outside Fourth Amendment protections:
+"The Fourth Amendment protects people, not places."
+
+KEY PRINCIPLES ESTABLISHED:
+1. Seizure and Search Apply: Both the stop and pat-down are Fourth Amendment intrusions requiring
+   constitutional justification.
+2. Reasonable Suspicion Standard: Officers need "specific and articulable facts" suggesting criminal
+   activity — not probable cause and not mere hunches.
+3. Scope Limitation: "A search for weapons must be strictly circumscribed by the exigencies which
+   justify its initiation." Officers may only pat down for weapons, not conduct a full search.
+4. Dual Inquiry: Courts assess (1) whether the stop was justified at inception, and (2) whether the
+   search's scope was reasonably related to the circumstances.
+
+DISSENT (Justice Douglas):
+Without probable cause, police possess "greater authority than a magistrate" to seize and search
+persons, which is contrary to constitutional principles.
+
+IMPACT:
+- Created the "stop and frisk" doctrine used by law enforcement across the U.S.
+- Reasonable suspicion is a lower standard than probable cause but must be based on specific,
+  articulable facts — not hunches, profiles, or gut feelings.
+- Later limited by Illinois v. Wardlow (2000): unprovoked flight from police in high-crime area
+  may contribute to reasonable suspicion.
+- Florida v. J.L. (2000): An anonymous tip alone, without more, does not create reasonable suspicion.

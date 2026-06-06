@@ -1,0 +1,174 @@
+LANDMARK U.S. CRIMINAL LAW CASES — SUMMARIES
+(Educational Reference Document)
+
+========================================================
+Miranda v. Arizona, 384 U.S. 436 (1966)
+========================================================
+Issue: Whether the Fifth Amendment's protection against self-incrimination requires police to inform
+suspects of their rights before custodial interrogation.
+
+Facts: Ernesto Miranda was arrested, taken to a police station, and interrogated for two hours without
+being informed of his right to have an attorney present or his right to remain silent. He signed a
+written confession that was used to convict him of rape and kidnapping.
+
+Held: The Supreme Court, in a 5-4 decision written by Chief Justice Warren, held that the prosecution
+may not use statements stemming from custodial interrogation of a defendant unless it demonstrates the
+use of procedural safeguards effective to secure the privilege against self-incrimination. Prior to any
+questioning, the person must be warned that they have the right to remain silent, that any statement
+they make may be used as evidence against them, and that they have the right to an attorney.
+
+Impact: Established the "Miranda warnings" now required before all custodial interrogations in the U.S.
+Later cases: Berghuis v. Thompkins (2010) — a suspect must explicitly invoke the right to remain silent;
+silence alone is not enough. Salinas v. Texas (2013) — pre-arrest, pre-Miranda silence can be used against
+a defendant if the right was not formally invoked.
+
+========================================================
+Gideon v. Wainwright, 372 U.S. 335 (1963)
+========================================================
+Issue: Does the Sixth Amendment right to counsel apply to state felony prosecutions?
+
+Facts: Clarence Gideon was charged with breaking and entering in Florida. Because he could not afford
+an attorney, he asked the court to appoint one. The court refused, stating Florida law only appointed
+counsel in capital cases. Gideon represented himself and was convicted.
+
+Held: Unanimously, the Supreme Court held that the Sixth Amendment's guarantee of counsel is a
+fundamental right essential to a fair trial and applies to the states through the Fourteenth Amendment.
+States must provide counsel to defendants in criminal cases who cannot afford to hire their own attorney.
+
+Impact: Established the public defender system. Extended in Argersinger v. Hamlin (1972) to any case
+where imprisonment is imposed, and in Alabama v. Shelton (2002) to suspended sentences involving
+imprisonment.
+
+========================================================
+Mapp v. Ohio, 367 U.S. 643 (1961)
+========================================================
+Issue: Does the Fourth Amendment's exclusionary rule apply to the states?
+
+Facts: Cleveland police, without a valid search warrant, forcibly entered Dollree Mapp's home and
+searched it. They found obscene materials and she was convicted. The Ohio Supreme Court upheld the
+conviction.
+
+Held: The Supreme Court held that the exclusionary rule — which prohibits illegally obtained evidence
+from being used in court — applies to the states through the Fourteenth Amendment.
+
+Impact: Made the Fourth Amendment fully enforceable against state law enforcement. Evidence obtained
+through illegal searches must be suppressed at trial. Later limited by United States v. Leon (1984)
+(good-faith exception) and Davis v. United States (2011) (good-faith reliance on binding appellate precedent).
+
+========================================================
+Terry v. Ohio, 392 U.S. 1 (1968)
+========================================================
+Issue: May police briefly stop and frisk a person based on less than probable cause?
+
+Facts: Officer Martin McFadden observed John Terry and others acting suspiciously, appearing to case
+a store for robbery. He stopped and patted down Terry, finding a concealed weapon. Terry was convicted
+of carrying a concealed weapon.
+
+Held: The Supreme Court held that a police officer may stop a person for a brief investigatory detention
+(a "Terry stop") based on a reasonable, articulable suspicion of criminal activity, which is less than
+probable cause. A protective frisk (pat-down) for weapons is permissible if the officer reasonably
+believes the suspect may be armed and dangerous.
+
+Impact: Created the "stop and frisk" doctrine. Reasonable suspicion is a lower standard than probable
+cause but must be based on specific, articulable facts — not hunches.
+
+========================================================
+Brady v. Maryland, 373 U.S. 83 (1963)
+========================================================
+Issue: Must the prosecution disclose evidence favorable to the defendant?
+
+Facts: John Brady was convicted of murder. After conviction, Brady discovered that the prosecution had
+withheld a co-defendant's confession that the co-defendant had actually committed the murder. Brady
+sought a new trial.
+
+Held: The Supreme Court held that the suppression by the prosecution of evidence favorable to an accused
+upon request violates due process where the evidence is material either to guilt or to punishment. The
+prosecution must disclose all material exculpatory evidence to the defense.
+
+Impact: Established the Brady doctrine. "Brady material" includes any evidence that is favorable to the
+defendant and material to guilt or punishment. Failure to disclose Brady material can result in reversal
+of conviction. Extended in Giglio v. United States (1972) to cover impeachment evidence (evidence
+affecting witness credibility).
+
+========================================================
+United States v. Booker, 543 U.S. 220 (2005)
+========================================================
+Issue: Are the Federal Sentencing Guidelines mandatory or advisory?
+
+Facts: Booker was convicted of drug offenses. At sentencing, the judge found additional drug quantities
+(not found by the jury) and enhanced the sentence under the mandatory Guidelines. The Supreme Court
+granted certiorari on whether this violated the Sixth Amendment.
+
+Held: The Supreme Court held that the Sixth Amendment is violated when a judge, rather than a jury,
+finds facts that are used to increase a defendant's sentence beyond the maximum that could be imposed
+based on the jury verdict alone. To remedy this, the Court excised the provision making the Guidelines
+mandatory, rendering them advisory. District courts must calculate the Guidelines range but may impose
+sentences outside that range, subject to review for reasonableness.
+
+Impact: Transformed the Federal Sentencing Guidelines from mandatory to advisory. Judges must still
+calculate the Guidelines range and consider it but have discretion to vary based on § 3553(a) factors.
+
+========================================================
+Atkins v. Virginia, 536 U.S. 304 (2002)
+========================================================
+Issue: Does executing a person with intellectual disability violate the Eighth Amendment?
+
+Held: The Supreme Court held that executing a mentally retarded (intellectually disabled) offender
+constitutes cruel and unusual punishment under the Eighth Amendment. A national consensus had emerged
+against such executions. States must determine intellectual disability before imposing death.
+
+========================================================
+Roper v. Simmons, 543 U.S. 551 (2005)
+========================================================
+Issue: Is it unconstitutional to execute individuals who were under 18 at the time of their crime?
+
+Held: The Supreme Court held that the Eighth and Fourteenth Amendments forbid imposition of the death
+penalty on offenders who were under the age of 18 when they committed their crimes. Juveniles are
+categorically less culpable than adult offenders due to their immaturity, susceptibility to peer
+pressure, and capacity for change.
+
+========================================================
+Riley v. California, 573 U.S. 373 (2014)
+========================================================
+Issue: May police search the digital contents of a cell phone found on an arrestee without a warrant?
+
+Facts: Police arrested Riley for a traffic violation, seized his smartphone, and searched through it
+without a warrant, finding evidence of gang activity and shooting. The evidence was used to convict him.
+
+Held: The Supreme Court unanimously held that police must generally get a warrant before searching the
+digital information on a cell phone seized from a person who has been arrested. The search-incident-to-arrest
+exception does not apply to cell phone data because cell phones differ in both a quantitative and a
+qualitative sense from other objects that might be kept on an arrestee's person. Cell phones can contain
+vast amounts of private information.
+
+Impact: Landmark digital privacy ruling. Searches of cell phone contents require a warrant absent exigent
+circumstances.
+
+========================================================
+Carpenter v. United States, 585 U.S. 296 (2018)
+========================================================
+Issue: Does the government need a warrant to obtain historical cell-site location information (CSLI)?
+
+Held: The Supreme Court held (5-4) that the government's acquisition of historical CSLI constitutes a
+Fourth Amendment search, and therefore generally requires a warrant supported by probable cause. The
+"third-party doctrine" (which holds that information shared with third parties loses Fourth Amendment
+protection) does not apply to CSLI given its comprehensive and detailed nature.
+
+Impact: Extended Fourth Amendment protections to digital-age location tracking. Significant limitation
+on the third-party doctrine.
+
+========================================================
+Strickland v. Washington, 466 U.S. 668 (1984)
+========================================================
+Issue: What is the standard for determining whether a criminal defendant received constitutionally
+ineffective assistance of counsel?
+
+Held: The Supreme Court established a two-part test for ineffective assistance of counsel claims:
+(1) Deficient Performance: The defendant must show that counsel's performance was deficient, meaning
+    it fell below an objective standard of reasonableness under prevailing professional norms.
+(2) Prejudice: The defendant must show that the deficient performance prejudiced the defense, meaning
+    there is a reasonable probability that, but for counsel's unprofessional errors, the result of the
+    proceeding would have been different.
+
+Impact: The controlling standard for Sixth Amendment ineffective assistance claims. Both prongs must be
+satisfied; courts may address them in either order.

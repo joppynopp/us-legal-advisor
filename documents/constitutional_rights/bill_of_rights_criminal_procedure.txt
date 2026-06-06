@@ -1,0 +1,136 @@
+CONSTITUTIONAL RIGHTS IN CRIMINAL PROCEEDINGS
+U.S. Constitution — Bill of Rights and Selected Amendments
+(Educational Reference Document)
+
+========================================================
+FOURTH AMENDMENT — Search and Seizure
+========================================================
+"The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable
+searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause,
+supported by Oath or affirmation, and particularly describing the place to be searched, and the persons
+or things to be seized."
+
+Key Doctrines:
+- Probable Cause: Police must have a reasonable basis to believe a crime has been or is being committed
+  before conducting a search or making an arrest.
+- Warrant Requirement: Generally, police must obtain a warrant from a neutral magistrate before searching.
+  Exceptions include: consent searches, searches incident to lawful arrest, plain view doctrine,
+  exigent circumstances (e.g., hot pursuit, imminent destruction of evidence), automobile exception,
+  stop-and-frisk (Terry stops based on reasonable suspicion).
+- Exclusionary Rule: Evidence obtained in violation of the Fourth Amendment is generally inadmissible
+  at trial (Mapp v. Ohio, 1961).
+- Good Faith Exception: Evidence obtained by officers acting in reasonable reliance on a warrant later
+  found to be defective may still be admissible (United States v. Leon, 1984).
+
+========================================================
+FIFTH AMENDMENT — Self-Incrimination, Double Jeopardy, Due Process
+========================================================
+"No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment
+or indictment of a Grand Jury, except in cases arising in the land or naval forces, or in the Militia,
+when in actual service in time of War or public danger; nor shall any person be subject for the same
+offence to be twice put in jeopardy of life or limb; nor shall be compelled in any criminal case to be
+a witness against himself, nor be deprived of life, liberty, or property, without due process of law..."
+
+Key Doctrines:
+- Grand Jury: Federal felony charges must be presented to a grand jury of 16–23 citizens who determine
+  whether probable cause exists to indict. (States are not required to use grand juries.)
+- Double Jeopardy: Once acquitted or convicted of an offense, a defendant cannot be tried again for the
+  same offense in the same jurisdiction. Separate sovereigns (federal and state) may each prosecute for
+  the same underlying conduct.
+- Self-Incrimination (Right to Remain Silent): No person can be forced to testify against themselves.
+  This right applies during police interrogation (Miranda warnings) and at trial. Invoking the right
+  cannot be used against a defendant at trial.
+- Due Process: The government must follow fair procedures before depriving a person of life, liberty,
+  or property. Includes both procedural due process (fair procedures) and substantive due process
+  (protection from fundamentally unfair laws).
+- Takings Clause: Private property cannot be taken for public use without just compensation.
+
+========================================================
+SIXTH AMENDMENT — Right to Counsel, Speedy Trial, Jury Trial
+========================================================
+"In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an
+impartial jury of the State and district wherein the crime shall have been committed, which district
+shall have been previously ascertained by law, and to be informed of the nature and cause of the
+accusation; to be confronted with the witnesses against him; to have compulsory process for obtaining
+witnesses in his favor, and to have the Assistance of Counsel for his defence."
+
+Key Doctrines:
+- Right to Counsel: Defendants facing imprisonment have the right to an attorney at every critical stage
+  of criminal proceedings. If they cannot afford one, the government must provide one (Gideon v. Wainwright, 1963).
+  Right attaches at the initiation of formal charges (indictment, arraignment, or preliminary hearing).
+- Effective Assistance of Counsel: Attorneys must provide competent representation. Ineffective assistance
+  that prejudices the outcome is grounds for appeal (Strickland v. Washington, 1984).
+- Speedy Trial: The Sixth Amendment and the Speedy Trial Act (18 U.S.C. § 3161) require trials to begin
+  promptly. Federal law: indictment within 30 days of arrest; trial within 70 days of indictment.
+- Jury Trial: The right to a 12-person jury applies to serious criminal offenses (those carrying more
+  than 6 months imprisonment). Defendants may waive this right and opt for a bench trial (decided by a judge).
+- Confrontation Clause: Defendants have the right to cross-examine witnesses who testify against them.
+- Compulsory Process: Defendants can subpoena witnesses to testify on their behalf.
+
+========================================================
+EIGHTH AMENDMENT — Bail, Cruel and Unusual Punishment
+========================================================
+"Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted."
+
+Key Doctrines:
+- Bail: Bail must not be set excessively high as a de facto detention mechanism. Courts consider flight risk
+  and danger to the community. The Bail Reform Act of 1984 allows pretrial detention without bail for
+  defendants who pose a danger to the community or are a flight risk.
+- Cruel and Unusual Punishment: Prohibits torture and grossly disproportionate sentences. The death penalty
+  is permissible under current precedent but subject to restrictions: cannot be applied to crimes other than
+  murder (Kennedy v. Louisiana, 2008), or to intellectually disabled defendants (Atkins v. Virginia, 2002),
+  or to offenders who were under 18 at the time of the crime (Roper v. Simmons, 2005).
+- Proportionality: Sentences must not be grossly disproportionate to the offense. Three-strikes laws have
+  been upheld as constitutional.
+
+========================================================
+MIRANDA RIGHTS (Miranda v. Arizona, 384 U.S. 436, 1966)
+========================================================
+Before custodial interrogation, police must inform suspects of the following rights:
+1. You have the right to remain silent.
+2. Anything you say can and will be used against you in a court of law.
+3. You have the right to an attorney.
+4. If you cannot afford an attorney, one will be appointed for you.
+
+Key Rules:
+- Miranda applies only to custodial interrogation (when a person is in custody AND being questioned).
+- A suspect may waive Miranda rights voluntarily, knowingly, and intelligently.
+- Invocation: If a suspect invokes the right to silence, questioning must cease immediately.
+  If they invoke the right to counsel, police must stop questioning until counsel is present.
+- Voluntary statements made before Miranda warnings, or during non-custodial encounters, are admissible.
+- Failure to give Miranda warnings does not result in dismissal of charges — it results in suppression
+  of the statements obtained during the un-warned interrogation.
+- Public Safety Exception: Police may ask questions necessary to address an immediate danger without
+  giving Miranda warnings first (New York v. Quarles, 1984).
+
+========================================================
+DUE PROCESS — Fourteenth Amendment (Applied to States)
+========================================================
+"...nor shall any State deprive any person of life, liberty, or property, without due process of law;
+nor deny to any person within its jurisdiction the equal protection of the laws."
+
+- Incorporation Doctrine: Most Bill of Rights protections apply to the states through the Fourteenth
+  Amendment's Due Process Clause (selective incorporation).
+- Brady Disclosure: Prosecutors must disclose all material exculpatory evidence to the defense
+  (Brady v. Maryland, 1963). Failure to do so can result in reversal of conviction.
+- Presumption of Innocence: Defendants are presumed innocent until proven guilty beyond a reasonable doubt.
+  This is the highest standard of proof in the U.S. legal system.
+- Burden of Proof: The prosecution bears the burden of proving every element of the offense beyond a
+  reasonable doubt. Defendants do not have to prove their innocence.
+
+========================================================
+PLEA BARGAINING
+========================================================
+Approximately 90–97% of federal criminal convictions result from guilty pleas rather than trials.
+Plea agreements are contracts between the defendant and the government, subject to judicial approval.
+Types of plea agreements:
+- Charge bargaining: Prosecutor drops or reduces charges in exchange for a guilty plea.
+- Sentence bargaining: Prosecutor recommends a specific sentence.
+- Count bargaining: Defendant pleads guilty to some counts and remaining counts are dismissed.
+
+Constitutional requirements for valid guilty pleas (Rule 11, Fed. R. Crim. P.):
+- The plea must be voluntary — free from coercion or promises outside the agreement.
+- The defendant must understand the charges and consequences of pleading guilty.
+- There must be a factual basis for the plea.
+- Defendants must be informed of the rights they are waiving (trial by jury, right to confront witnesses,
+  privilege against self-incrimination).

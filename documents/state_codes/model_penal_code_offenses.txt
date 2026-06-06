@@ -1,0 +1,186 @@
+MODEL PENAL CODE (MPC) — SELECTED OFFENSE DEFINITIONS
+American Law Institute (1962, Updated 1981 and 2017)
+(The MPC is not enacted law but has been adopted by many states. Educational reference only.)
+
+========================================================
+PART I — GENERAL PRINCIPLES
+========================================================
+
+§ 1.04 — Classes of Crimes
+(1) Crimes defined by this Code are classified as felonies, misdemeanors, or petty misdemeanors.
+(2) Felonies are classified as first degree, second degree, and third degree.
+(3) A crime is a felony of the first degree if it is so designated in this Code or if a person convicted
+    thereof may be sentenced to imprisonment for a term that is not fixed by the Code, or imprisonment in
+    excess of 10 years.
+
+§ 2.02 — General Requirements of Culpability (Mental States)
+The four mental states (mens rea) under the MPC:
+(a) Purposely: A person acts purposely with respect to a material element of an offense when it is his
+    conscious object to engage in that conduct or to cause that result.
+(b) Knowingly: A person acts knowingly with respect to a material element of an offense when he is
+    aware that his conduct is of that nature or that such circumstances exist, or is aware that it is
+    practically certain that his conduct will cause such a result.
+(c) Recklessly: A person acts recklessly when he consciously disregards a substantial and unjustifiable
+    risk that the material element exists or will result from his conduct. The risk must be of such a
+    nature and degree that, considering the nature and purpose of the actor's conduct and the circumstances
+    known to him, its disregard involves a gross deviation from the standard of conduct that a law-abiding
+    person would observe in the actor's situation.
+(d) Negligently: A person acts negligently when he should be aware of a substantial and unjustifiable
+    risk that the material element exists or will result from his conduct. The risk must be of such a
+    nature and degree that the actor's failure to perceive it, considering the nature and purpose of his
+    conduct and the circumstances known to him, involves a gross deviation from the standard of care
+    that a reasonable person would observe in the actor's situation.
+
+NOTE: If no mental state is specified in the statute, "recklessly" is the default standard.
+
+========================================================
+PART II — DEFINITION OF SPECIFIC CRIMES
+
+§ 210 — HOMICIDE
+========================================================
+§ 210.1 — Criminal Homicide
+A person is guilty of criminal homicide if he purposely, knowingly, recklessly, or negligently causes
+the death of another human being. Criminal homicide is murder, manslaughter, or negligent homicide.
+
+§ 210.2 — Murder
+(1) Except as provided in § 210.3, criminal homicide constitutes murder when:
+    (a) it is committed purposely or knowingly; or
+    (b) it is committed recklessly under circumstances manifesting extreme indifference to the value of
+        human life. Such recklessness and indifference are presumed if the actor is engaged or is an
+        accomplice in the commission of robbery, rape or deviate sexual intercourse by force or threat of
+        force, arson, burglary, kidnapping, or felonious escape.
+(2) Murder is a felony of the first degree.
+
+§ 210.3 — Manslaughter
+(1) Criminal homicide constitutes manslaughter when:
+    (a) it is committed recklessly; or
+    (b) a homicide which would otherwise be murder is committed under the influence of extreme mental or
+        emotional disturbance for which there is reasonable explanation or excuse.
+(2) Manslaughter is a felony of the second degree.
+
+§ 210.4 — Negligent Homicide
+(1) Criminal homicide constitutes negligent homicide when it is committed negligently.
+(2) Negligent homicide is a felony of the third degree.
+
+========================================================
+§ 211 — ASSAULT AND RELATED OFFENSES
+========================================================
+§ 211.1 — Assault
+(1) Simple Assault. A person is guilty of assault if he:
+    (a) attempts to cause or purposely, knowingly, or recklessly causes bodily injury to another; or
+    (b) negligently causes bodily injury to another with a deadly weapon; or
+    (c) attempts by physical menace to put another in fear of imminent serious bodily injury.
+    Simple assault is a misdemeanor.
+
+(2) Aggravated Assault. A person is guilty of aggravated assault if he:
+    (a) attempts to cause serious bodily injury to another, or causes such injury purposely, knowingly, or
+        recklessly under circumstances manifesting extreme indifference to the value of human life; or
+    (b) attempts to cause or purposely or knowingly causes bodily injury to another with a deadly weapon.
+    Aggravated assault is a felony of the second degree where serious bodily injury is caused or attempted;
+    otherwise it is a felony of the third degree.
+
+§ 211.2 — Recklessly Endangering Another Person
+A person commits a misdemeanor if he recklessly engages in conduct which places or may place another
+person in danger of death or serious bodily injury.
+
+========================================================
+§ 212 — KIDNAPPING AND RELATED OFFENSES
+========================================================
+§ 212.1 — Kidnapping
+A person is guilty of kidnapping if he unlawfully removes another from his place of residence or business
+or a substantial distance from the vicinity where he is found, or if he unlawfully confines another for
+a substantial period in a place of isolation, with any of the following purposes:
+(a) to hold for ransom or reward, or as a shield or hostage;
+(b) to facilitate commission of any felony or flight after the commission;
+(c) to inflict bodily injury on or to terrorize the victim or another;
+(d) to interfere with the performance of any governmental or political function.
+Kidnapping is a felony of the first degree unless the actor voluntarily releases the victim alive and
+in a safe place prior to trial, in which case it is a felony of the second degree.
+
+========================================================
+§ 220 — ARSON AND RELATED OFFENSES
+========================================================
+§ 220.1 — Arson
+(1) A person is guilty of arson, a felony of the second degree, if he starts a fire or causes an explosion
+    with the purpose of destroying a building or occupied structure of another.
+(2) A person is guilty of arson, a felony of the first degree, if he purposely starts a fire or causes
+    an explosion in circumstances creating a substantial risk of bodily injury to any person.
+
+========================================================
+§ 221 — BURGLARY AND OTHER CRIMINAL INTRUSION
+========================================================
+§ 221.1 — Burglary
+(1) A person is guilty of burglary if he enters a building or occupied structure, or separately secured
+    portion thereof, with purpose to commit a crime therein, unless the premises are at the time open to
+    the public or the actor is licensed or privileged to enter.
+(2) Burglary is a felony of the second degree if it is perpetrated in the dwelling of another at night,
+    or if, in the course of committing the offense, the actor purposely, knowingly, or recklessly inflicts
+    or attempts to inflict bodily injury on anyone. Otherwise, burglary is a felony of the third degree.
+
+========================================================
+§ 222 — ROBBERY
+========================================================
+§ 222.1 — Robbery
+(1) A person is guilty of robbery if, in the course of committing a theft, he:
+    (a) inflicts serious bodily injury upon another; or
+    (b) threatens another with or purposely puts him in fear of immediate serious bodily injury; or
+    (c) commits or threatens to commit any felony of the first or second degree.
+(2) An act shall be deemed "in the course of committing a theft" if it occurs in an attempt to commit
+    theft or in flight after the attempt or commission.
+(3) Robbery is a felony of the second degree, except that it is a felony of the first degree if in the
+    course of committing the theft the actor attempts to kill anyone, or purposely inflicts or attempts
+    to inflict serious bodily injury.
+
+========================================================
+§ 223 — THEFT AND RELATED OFFENSES
+========================================================
+§ 223.2 — Theft by Unlawful Taking
+A person is guilty of theft if he unlawfully takes, or exercises unlawful control over, movable property
+of another with purpose to deprive him thereof.
+
+§ 223.3 — Theft by Deception
+A person is guilty of theft if he purposely obtains property of another by deception.
+
+Grading of theft offenses:
+- Felony of the third degree if the amount involved exceeds $500 (or any amount for motor vehicle theft
+  or from the person).
+- Misdemeanor if the amount exceeds $50 but not $500.
+- Petty misdemeanor if the amount is $50 or less.
+
+========================================================
+§ 230 — OFFENSES AGAINST THE FAMILY
+========================================================
+§ 230.5 — Persistent Non-Support
+A person commits a misdemeanor if he persistently fails to provide support which he can provide and
+which he knows he is legally obliged to provide to a spouse, child, or other dependent.
+
+========================================================
+DEFENSES — SELECTED PROVISIONS
+========================================================
+
+§ 3.02 — Justification Generally: Choice of Evils (Necessity Defense)
+Conduct that the actor believes to be necessary to avoid a harm or evil to himself or to another is
+justifiable, provided that the harm or evil sought to be avoided by such conduct is greater than that
+sought to be prevented by the law defining the offense charged.
+
+§ 3.04 — Use of Force in Self-Protection
+The use of force upon or toward another person is justifiable when the actor believes that such force
+is immediately necessary for the purpose of protecting himself against the use of unlawful force by
+such other person on the present occasion. The use of deadly force is not justifiable unless the actor
+believes that such force is necessary to protect himself against death, serious bodily injury, kidnapping,
+or sexual intercourse compelled by force or threat.
+
+§ 3.06 — Use of Force for the Protection of Property
+The use of force upon or toward the person of another is justifiable when the actor believes that such
+force is immediately necessary to prevent or terminate an unlawful entry or other trespass upon land or
+movable property, or to prevent theft or other criminal taking of property.
+Deadly force: Not justified solely to protect property. Only justified if the person first requests
+the person to desist, and the person is using or attempting to use force that creates a substantial
+danger of death or serious bodily injury.
+
+§ 4.01 — Mental Disease or Defect Excluding Responsibility (Insanity Defense)
+A person is not responsible for criminal conduct if at the time of such conduct as a result of mental
+disease or defect he lacks substantial capacity either to appreciate the criminality (wrongfulness) of
+his conduct or to conform his conduct to the requirements of law.
+The terms "mental disease or defect" do not include an abnormality manifested only by repeated criminal
+or otherwise antisocial conduct.
